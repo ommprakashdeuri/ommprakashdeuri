@@ -32,9 +32,6 @@
 <p align="center">
   <img height="280" src="https://github-readme-activity-graph.vercel.app/graph?username=ommprakashdeuri&theme=radical&radius=10" alt="ommprakashdeuri's Activity Graph" />
 </p>
-<div align="center">
-  <img src="profile-3d-city.svg" alt="3D City" width="100%" />
-</div>
 
 
 ## 🛠️ Languages & Tools
@@ -93,14 +90,6 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="40" />&nbsp;
   <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="40" />
 </p>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ommprakashdeuri/ommprakashdeuri/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ommprakashdeuri/ommprakashdeuri/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/ommprakashdeuri/ommprakashdeuri/output/github-snake.svg" />
-  </picture>
-</div>
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Bottom Line" width="100%" />
