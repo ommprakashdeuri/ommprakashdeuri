@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Omm Prakash Deuri — BCA Cybersecurity Student | Ethical Hacker" />
+  <img src="assets/hero.svg?v=2" width="100%" alt="Omm Prakash Deuri — BCA Cybersecurity Student | Ethical Hacker" />
 </div>
 
 <p align="right">
@@ -15,10 +15,10 @@
 <table border="0" cellspacing="0" cellpadding="0" width="100%">
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/about-card.svg" width="100%" alt="About — Think like an attacker" />
+      <img src="assets/about-card.svg?v=2" width="100%" alt="About — Think like an attacker" />
     </td>
     <td width="50%" valign="top">
-      <img src="assets/focus-card.svg" width="100%" alt="Focus Areas" />
+      <img src="assets/focus-card.svg?v=2" width="100%" alt="Focus Areas" />
     </td>
   </tr>
 </table>
