@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg?v=2" width="100%" alt="Omm Prakash Deuri — BCA Cybersecurity Student | Ethical Hacker" />
+  <img src="assets/hero.svg?v=3" width="100%" alt="Omm Prakash Deuri — BCA Cybersecurity Student | Ethical Hacker" />
 </div>
 
 <p align="right">
