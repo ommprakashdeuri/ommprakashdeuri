@@ -70,6 +70,12 @@
 <br/>
 
 <div align="center">
+  <img src="assets/eye-banner.gif" width="100%" alt="ASCII Surveillance Eye" />
+</div>
+
+<br/>
+
+<div align="center">
   <img src="assets/final-divider.svg" width="100%" alt="SYN ACK 200 OK" />
 </div>
 
