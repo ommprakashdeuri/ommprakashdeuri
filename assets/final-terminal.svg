@@ -1,0 +1,81 @@
+<svg width="1000" height="218" viewBox="0 0 1000 218" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="termClip">
+      <rect x="6" y="6" width="988" height="206" rx="15"/>
+    </clipPath>
+    <clipPath id="type1">
+      <rect x="34" y="54" width="0" height="26">
+        <animate attributeName="width" values="0;0;520;520" keyTimes="0;0.04;0.22;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="type2">
+      <rect x="34" y="84" width="0" height="26">
+        <animate attributeName="width" values="0;0;780;780" keyTimes="0;0.26;0.34;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="type3">
+      <rect x="34" y="114" width="0" height="26">
+        <animate attributeName="width" values="0;0;620;620" keyTimes="0;0.40;0.58;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="type4">
+      <rect x="34" y="144" width="0" height="26">
+        <animate attributeName="width" values="0;0;880;880" keyTimes="0;0.62;0.74;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="type5">
+      <rect x="34" y="174" width="0" height="26">
+        <animate attributeName="width" values="0;0;900;900" keyTimes="0;0.78;0.90;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Shell -->
+  <rect x="1" y="1" width="998" height="216" rx="20" fill="#000000" stroke="#143318" stroke-width="1"/>
+  <g clip-path="url(#termClip)">
+    <rect x="6" y="6" width="988" height="206" rx="15" fill="#050805"/>
+    <!-- Terminal Header Bar -->
+    <rect x="6" y="6" width="988" height="36" fill="#0A110A"/>
+    <line x1="6" y1="42" x2="994" y2="42" stroke="#143318" stroke-width="1"/>
+    <!-- Window Dots -->
+    <circle cx="30" cy="24" r="5" fill="#FF2A4B" fill-opacity="0.75"/>
+    <circle cx="48" cy="24" r="5" fill="#F59E0B" fill-opacity="0.75"/>
+    <circle cx="66" cy="24" r="5" fill="#00FF41" fill-opacity="0.85"/>
+    <text x="500" y="28" text-anchor="middle" fill="#4D7A56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">tony@sec-lab:~ — bash (interactive)</text>
+
+    <!-- Animated Typing Lines -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+      <g clip-path="url(#type1)">
+        <text x="34" y="72" fill="#00FF41">┌──(</text>
+        <text x="68" y="72" fill="#4ADE80">tony@sec-lab</text>
+        <text x="166" y="72" fill="#00FF41">)-[</text>
+        <text x="190" y="72" fill="#E5FFE9">~</text>
+        <text x="200" y="72" fill="#00FF41">] $ </text>
+        <text x="234" y="72" fill="#E5FFE9">whoami --verbose</text>
+      </g>
+      <g clip-path="url(#type2)">
+        <text x="34" y="102" fill="#7DA885">[+] identity   :</text>
+        <text x="176" y="102" fill="#86EFAC">Omm Prakash Deuri</text>
+        <text x="328" y="102" fill="#4D7A56"> // BCA Cybersecurity · India</text>
+      </g>
+      <g clip-path="url(#type3)">
+        <text x="34" y="132" fill="#00FF41">$ </text>
+        <text x="52" y="132" fill="#E5FFE9">cat /etc/mission.conf</text>
+      </g>
+      <g clip-path="url(#type4)">
+        <text x="34" y="162" fill="#7DA885">[+] mission    :</text>
+        <text x="176" y="162" fill="#86EFAC">“To beat a hacker, you have to think like one.”</text>
+      </g>
+      <g clip-path="url(#type5)">
+        <text x="34" y="192" fill="#00FF41">[●] modules    :</text>
+        <text x="176" y="192" fill="#C7F9D0">red_team  |  web_pentest  |  reverse_eng  |  automation</text>
+      </g>
+    </g>
+
+    <!-- Live Blinking Prompt Cursor -->
+    <rect x="646" y="179" width="8.5" height="15" rx="1" fill="#00FF41">
+      <animate attributeName="opacity" values="0;0;1;0;1;0" keyTimes="0;0.78;0.82;0.88;0.94;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="6.5" y="6.5" width="987" height="205" rx="14.5" fill="none" stroke="#1E4D24" stroke-width="1"/>
+</svg>

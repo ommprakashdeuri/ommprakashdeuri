@@ -1,0 +1,26 @@
+<svg width="1000" height="78" viewBox="0 0 1000 78" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footLine" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050805" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#00FF41" stop-opacity="0.45"/>
+      <stop offset="65%" stop-color="#00C833" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#050805" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="matrixStrip">
+      <rect x="0" y="0" width="1000" height="26"/>
+    </clipPath>
+  </defs>
+
+  <!-- Subtle Animated ASCII Matrix Shimmer Strip -->
+  <g clip-path="url(#matrixStrip)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#00FF41">
+    <text x="0" y="17" fill-opacity="0.18">01001111 01001101 01001101 · 0x54 0x4F 0x4E 0x59 · 01110011 01100101 01100011 · 0xDE 0xAD 0xBE 0xEF · 01001111 01001101 01001101 · 0x54 0x4F 0x4E 0x59 ·
+      <animate attributeName="x" values="-220;40;-220" dur="14s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <line x1="0" y1="30" x2="1000" y2="30" stroke="url(#footLine)" stroke-width="1"/>
+  <text x="500" y="56" text-anchor="middle" fill="#4D7A56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.1">OMM PRAKASH DEURI  ·  [TLS 1.3 ENCRYPTED]  ·  EOF</text>
+  <rect x="698" y="45" width="7" height="12" rx="1" fill="#00FF41">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
