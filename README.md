@@ -31,32 +31,32 @@
   <tr>
     <td><b>Core</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-      <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+      <img src="https://img.shields.io/badge/Python-050805?style=for-the-badge&logo=python&logoColor=00FF41" alt="Python" />
+      <img src="https://img.shields.io/badge/C-050805?style=for-the-badge&logo=c&logoColor=00FF41" alt="C" />
+      <img src="https://img.shields.io/badge/C++-050805?style=for-the-badge&logo=cplusplus&logoColor=00FF41" alt="C++" />
+      <img src="https://img.shields.io/badge/Java-050805?style=for-the-badge&logo=openjdk&logoColor=00FF41" alt="Java" />
+      <img src="https://img.shields.io/badge/JavaScript-050805?style=for-the-badge&logo=javascript&logoColor=00FF41" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Bash-050805?style=for-the-badge&logo=gnubash&logoColor=00FF41" alt="Bash" />
     </td>
   </tr>
   <tr>
     <td><b>Security &amp; Systems</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-      <img src="https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white" alt="WireGuard" />
-      <img src="https://img.shields.io/badge/Tor-7E4798?style=for-the-badge&logo=torproject&logoColor=white" alt="Tor" />
-      <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
-      <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
+      <img src="https://img.shields.io/badge/Linux-050805?style=for-the-badge&logo=linux&logoColor=4ADE80" alt="Linux" />
+      <img src="https://img.shields.io/badge/WireGuard-050805?style=for-the-badge&logo=wireguard&logoColor=4ADE80" alt="WireGuard" />
+      <img src="https://img.shields.io/badge/Tor-050805?style=for-the-badge&logo=torproject&logoColor=4ADE80" alt="Tor" />
+      <img src="https://img.shields.io/badge/Raspberry_Pi-050805?style=for-the-badge&logo=raspberrypi&logoColor=4ADE80" alt="Raspberry Pi" />
+      <img src="https://img.shields.io/badge/Prometheus-050805?style=for-the-badge&logo=prometheus&logoColor=4ADE80" alt="Prometheus" />
     </td>
   </tr>
   <tr>
     <td><b>Cloud &amp; Dev</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-      <img src="https://img.shields.io/badge/Azure-0072C6?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
-      <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
+      <img src="https://img.shields.io/badge/Git-050805?style=for-the-badge&logo=git&logoColor=7DA885" alt="Git" />
+      <img src="https://img.shields.io/badge/Docker-050805?style=for-the-badge&logo=docker&logoColor=7DA885" alt="Docker" />
+      <img src="https://img.shields.io/badge/Google_Cloud-050805?style=for-the-badge&logo=googlecloud&logoColor=7DA885" alt="Google Cloud" />
+      <img src="https://img.shields.io/badge/Azure-050805?style=for-the-badge&logo=microsoftazure&logoColor=7DA885" alt="Azure" />
+      <img src="https://img.shields.io/badge/Oracle-050805?style=for-the-badge&logo=oracle&logoColor=7DA885" alt="Oracle" />
     </td>
   </tr>
 </table>
