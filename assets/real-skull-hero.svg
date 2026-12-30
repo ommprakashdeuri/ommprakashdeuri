@@ -21,6 +21,36 @@
     <clipPath id="heroClip">
       <rect x="4" y="4" width="992" height="322" rx="18"/>
     </clipPath>
+    <!-- Realistic Skull Shading & Glitch Slice Clips -->
+    <radialGradient id="skullMist" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#008F4C" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#020403" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="boneGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B8FFE0" stop-opacity="0.90"/>
+      <stop offset="32%" stop-color="#00FF9C" stop-opacity="0.58"/>
+      <stop offset="72%" stop-color="#008F4C" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#052E1A" stop-opacity="0.22"/>
+    </linearGradient>
+    <radialGradient id="socketGrad" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.98"/>
+      <stop offset="82%" stop-color="#020A06" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#00FF41" stop-opacity="0.28"/>
+    </radialGradient>
+    <linearGradient id="jawGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#003D20" stop-opacity="0.18"/>
+    </linearGradient>
+    <clipPath id="skullSliceA">
+      <rect x="-120" y="-120" width="240" height="72"/>
+    </clipPath>
+    <clipPath id="skullSliceB">
+      <rect x="-120" y="-48" width="240" height="58"/>
+    </clipPath>
+    <clipPath id="skullSliceC">
+      <rect x="-120" y="10" width="240" height="120"/>
+    </clipPath>
   </defs>
 
   <!-- Outer Dark Frame -->
@@ -81,43 +111,107 @@
       </text>
     </g>
 
-    <!-- Glitched Fading Hacker Skull (Background Atmosphere) -->
-    <g transform="translate(500, 168) scale(1.18)">
-      <animate attributeName="opacity" values="0;0;0.26;0.08;0.30;0.22;0;0" keyTimes="0;0.14;0.34;0.42;0.54;0.68;0.86;1" dur="6s" repeatCount="indefinite"/>
-      <!-- Red Glitch Ghost Layer -->
-      <g fill="none" stroke="#FF1E3C" stroke-width="2" opacity="0.75">
-        <path d="M-56,-12 C-56,-62 -32,-88 0,-88 C32,-88 56,-62 56,-12 C56,16 44,34 34,44 L34,68 L-34,68 L-34,44 C-44,34 -56,16 -56,-12 Z"/>
-        <ellipse cx="-21" cy="-8" rx="14" ry="16"/>
-        <ellipse cx="21" cy="-8" rx="14" ry="16"/>
-        <path d="M0,14 L-9,32 L9,32 Z"/>
-        <animateTransform attributeName="transform" type="translate" values="0 0;-5 0;6 -2;-3 1;0 0;0 0" keyTimes="0;0.28;0.32;0.36;0.40;1" dur="2.4s" repeatCount="indefinite"/>
+    <!-- Realistic Anatomical Cyberpunk Glitch Skull (Reference: Steam Video Vibe) -->
+    <g transform="translate(508, 166) scale(1.16)">
+      <!-- Slow Fade In / Flicker Hold / Fade Out Every 6.4s -->
+      <animate attributeName="opacity" values="0;0;0.34;0.14;0.42;0.30;0.10;0.38;0;0" keyTimes="0;0.10;0.28;0.34;0.44;0.58;0.64;0.74;0.90;1" dur="6.4s" repeatCount="indefinite"/>
+
+      <!-- Eerie Emerald Fog Halo Behind Skull -->
+      <ellipse cx="0" cy="-6" rx="126" ry="128" fill="url(#skullMist)"/>
+
+      <!-- Reusable Anatomical Skull Definition (rendered inline via layers) -->
+      <!-- 1. Crimson Chromatic Aberration Ghost (Offset on Glitch Spikes) -->
+      <g fill="none" stroke="#FF1E3C" stroke-width="1.6" opacity="0">
+        <path d="M0,-96 C38,-96 66,-72 70,-36 C72,-18 68,-4 60,10 C56,18 62,28 58,40 C54,52 42,60 36,68 C30,78 28,96 14,102 L-14,102 C-28,96 -30,78 -36,68 C-42,60 -54,52 -58,40 C-62,28 -56,18 -60,10 C-68,-4 -72,-18 -70,-36 C-66,-72 -38,-96 0,-96 Z"/>
+        <path d="M-46,-2 C-42,-22 -24,-26 -10,-16 C-6,-10 -8,8 -16,16 C-26,22 -42,16 -46,-2 Z"/>
+        <path d="M46,-2 C42,-22 24,-26 10,-16 C6,-10 8,8 16,16 C26,22 42,16 46,-2 Z"/>
+        <path d="M0,12 L-12,42 C-8,48 -3,46 0,40 C3,46 8,48 12,42 Z"/>
+        <animate attributeName="opacity" values="0;0;0.85;0.2;0.75;0;0;0.65;0" keyTimes="0;0.24;0.28;0.31;0.35;0.39;0.72;0.76;1" dur="2.2s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;-7 1;8 -2;-4 0;0 0" keyTimes="0;0.28;0.32;0.36;1" dur="2.2s" repeatCount="indefinite"/>
       </g>
-      <!-- Primary Phosphor Green Skull -->
-      <g fill="#00FF41" fill-opacity="0.18" stroke="#00FF41" stroke-width="2">
-        <path d="M-56,-12 C-56,-62 -32,-88 0,-88 C32,-88 56,-62 56,-12 C56,16 44,34 34,44 L34,68 L-34,68 L-34,44 C-44,34 -56,16 -56,-12 Z"/>
-        <!-- Hollow Eye Sockets -->
-        <ellipse cx="-21" cy="-8" rx="14" ry="16" fill="#020403" fill-opacity="0.92"/>
-        <ellipse cx="21" cy="-8" rx="14" ry="16" fill="#020403" fill-opacity="0.92"/>
-        <!-- Glowing Red Pupils -->
-        <circle cx="-21" cy="-8" r="3.5" fill="#FF1E3C" stroke="none">
-          <animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="21" cy="-8" r="3.5" fill="#FF1E3C" stroke="none">
-          <animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite"/>
-        </circle>
-        <!-- Nasal Cavity -->
-        <path d="M0,14 L-9,32 L9,32 Z" fill="#020403" fill-opacity="0.92"/>
-        <!-- Jaw Teeth Dividers -->
-        <line x1="-18" y1="50" x2="-18" y2="68" stroke="#00FF41" stroke-width="2"/>
-        <line x1="-6" y1="50" x2="-6" y2="68" stroke="#00FF41" stroke-width="2"/>
-        <line x1="6" y1="50" x2="6" y2="68" stroke="#00FF41" stroke-width="2"/>
-        <line x1="18" y1="50" x2="18" y2="68" stroke="#00FF41" stroke-width="2"/>
-        <animateTransform attributeName="transform" type="translate" values="0 0;3 0;-4 1;2 0;0 0;0 0" keyTimes="0;0.28;0.32;0.36;0.40;1" dur="2.4s" repeatCount="indefinite"/>
+
+      <!-- 2. Upper Cranium Slice (Datamosh Shift A) -->
+      <g clip-path="url(#skullSliceA)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 0;4 0;0 0" keyTimes="0;0.40;0.43;0.46;1" dur="2.6s" repeatCount="indefinite"/>
+        <path d="M0,-96 C38,-96 66,-72 70,-36 C72,-18 68,-4 60,10 C56,18 62,28 58,40 C54,52 42,60 36,68 C30,78 28,96 14,102 L-14,102 C-28,96 -30,78 -36,68 C-42,60 -54,52 -58,40 C-62,28 -56,18 -60,10 C-68,-4 -72,-18 -70,-36 C-66,-72 -38,-96 0,-96 Z" fill="url(#boneGrad)" stroke="#00FF9C" stroke-width="1.3"/>
+        <!-- Parietal & Frontal Highlight Contours -->
+        <path d="M-38,-68 C-20,-84 20,-84 38,-68" fill="none" stroke="#E0FFF2" stroke-opacity="0.55" stroke-width="1.5"/>
+        <path d="M-56,-42 C-52,-60 -36,-72 -22,-74" fill="none" stroke="#00FF9C" stroke-opacity="0.35" stroke-width="1"/>
+        <path d="M56,-42 C52,-60 36,-72 22,-74" fill="none" stroke="#00FF9C" stroke-opacity="0.35" stroke-width="1"/>
+        <!-- Subtle Cranial Suture Crack -->
+        <path d="M0,-92 L3,-78 L-4,-66 L2,-54" fill="none" stroke="#020403" stroke-opacity="0.55" stroke-width="1.2"/>
+        <!-- Temporal Hollows -->
+        <ellipse cx="-52" cy="-40" rx="9" ry="18" fill="#020A06" fill-opacity="0.45"/>
+        <ellipse cx="52" cy="-40" rx="9" ry="18" fill="#020A06" fill-opacity="0.45"/>
       </g>
-      <!-- Glitch Scan Slice Across Skull -->
-      <rect x="-72" y="-18" width="144" height="5" fill="#00FF41" fill-opacity="0.45">
-        <animate attributeName="y" values="-80;65;-20;40;-80" dur="3.1s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.7;0.1;0.6;0" dur="3.1s" repeatCount="indefinite"/>
+
+      <!-- 3. Orbital / Mid-Face Slice (Datamosh Shift B) -->
+      <g clip-path="url(#skullSliceB)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;8 0;-6 0;0 0" keyTimes="0;0.40;0.43;0.46;1" dur="2.6s" repeatCount="indefinite"/>
+        <!-- Outer Bone Face -->
+        <path d="M0,-96 C38,-96 66,-72 70,-36 C72,-18 68,-4 60,10 C56,18 62,28 58,40 C54,52 42,60 36,68 C30,78 28,96 14,102 L-14,102 C-28,96 -30,78 -36,68 C-42,60 -54,52 -58,40 C-62,28 -56,18 -60,10 C-68,-4 -72,-18 -70,-36 C-66,-72 -38,-96 0,-96 Z" fill="url(#boneGrad)" stroke="#00FF9C" stroke-width="1.3"/>
+        <!-- Supraorbital Brow Ridge -->
+        <path d="M-54,-20 C-36,-34 -14,-28 0,-18 C14,-28 36,-34 54,-20" fill="none" stroke="#E0FFF2" stroke-opacity="0.48" stroke-width="2"/>
+        <!-- Deep Shaded Eye Sockets -->
+        <path d="M-47,-2 C-43,-22 -22,-27 -10,-15 C-6,-8 -9,10 -18,17 C-29,23 -43,16 -47,-2 Z" fill="url(#socketGrad)" stroke="#00FF9C" stroke-opacity="0.65" stroke-width="1"/>
+        <path d="M47,-2 C43,-22 22,-27 10,-15 C6,-8 9,10 18,17 C29,23 43,16 47,-2 Z" fill="url(#socketGrad)" stroke="#00FF9C" stroke-opacity="0.65" stroke-width="1"/>
+        <!-- Pinpoint Glowing Crimson Embers in Sockets -->
+        <circle cx="-27" cy="-3" r="3.4" fill="#FF1E3C">
+          <animate attributeName="opacity" values="0.25;1;0.4;1;0.25" dur="1.7s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="-27" cy="-3" r="7.5" fill="#FF1E3C" fill-opacity="0.22">
+          <animate attributeName="opacity" values="0.05;0.35;0.05" dur="1.7s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="27" cy="-3" r="3.4" fill="#FF1E3C">
+          <animate attributeName="opacity" values="0.25;1;0.4;1;0.25" dur="1.7s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="27" cy="-3" r="7.5" fill="#FF1E3C" fill-opacity="0.22">
+          <animate attributeName="opacity" values="0.05;0.35;0.05" dur="1.7s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <!-- 4. Cheekbones / Nasal / Maxilla / Jaw Slice (Datamosh Shift C) -->
+      <g clip-path="url(#skullSliceC)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;-4 0;5 0;0 0" keyTimes="0;0.40;0.43;0.46;1" dur="2.6s" repeatCount="indefinite"/>
+        <path d="M0,-96 C38,-96 66,-72 70,-36 C72,-18 68,-4 60,10 C56,18 62,28 58,40 C54,52 42,60 36,68 C30,78 28,96 14,102 L-14,102 C-28,96 -30,78 -36,68 C-42,60 -54,52 -58,40 C-62,28 -56,18 -60,10 C-68,-4 -72,-18 -70,-36 C-66,-72 -38,-96 0,-96 Z" fill="url(#jawGrad)" stroke="#00FF9C" stroke-width="1.3"/>
+        <!-- Zygomatic Cheekbone Ridges & Hollows -->
+        <path d="M-56,18 C-48,26 -36,28 -26,24" fill="none" stroke="#E0FFF2" stroke-opacity="0.42" stroke-width="1.6"/>
+        <path d="M56,18 C48,26 36,28 26,24" fill="none" stroke="#E0FFF2" stroke-opacity="0.42" stroke-width="1.6"/>
+        <path d="M-54,32 C-46,42 -36,46 -28,44 L-34,58 C-46,52 -54,44 -54,32 Z" fill="#020A06" fill-opacity="0.58"/>
+        <path d="M54,32 C46,42 36,46 28,44 L34,58 C46,52 54,44 54,32 Z" fill="#020A06" fill-opacity="0.58"/>
+        <!-- Nasal Cavity with Septum Bridge -->
+        <path d="M0,10 C-6,22 -12,34 -11,42 C-7,46 -2,45 0,40 C2,45 7,46 11,42 C12,34 6,22 0,10 Z" fill="#020403" stroke="#00FF9C" stroke-opacity="0.55" stroke-width="1"/>
+        <line x1="0" y1="16" x2="0" y2="41" stroke="#00FF9C" stroke-opacity="0.55" stroke-width="1.2"/>
+        <!-- Articulated Upper Teeth Row -->
+        <path d="M-24,58 L24,58 L22,74 L-22,74 Z" fill="#020A06" fill-opacity="0.88" stroke="#00FF9C" stroke-opacity="0.45" stroke-width="0.9"/>
+        <g fill="#B8FFE0" fill-opacity="0.62">
+          <rect x="-21" y="60" width="5" height="12" rx="1.4"/>
+          <rect x="-14" y="59" width="5.5" height="13" rx="1.5"/>
+          <rect x="-6.5" y="59" width="5.8" height="13.5" rx="1.5"/>
+          <rect x="0.7" y="59" width="5.8" height="13.5" rx="1.5"/>
+          <rect x="8.5" y="59" width="5.5" height="13" rx="1.5"/>
+          <rect x="16" y="60" width="5" height="12" rx="1.4"/>
+        </g>
+        <!-- Mandible Teeth & Chin Cleft -->
+        <path d="M-18,79 L18,79 L15,92 L-15,92 Z" fill="#020A06" fill-opacity="0.78"/>
+        <g fill="#00FF9C" fill-opacity="0.42">
+          <rect x="-16" y="80" width="4.5" height="10" rx="1.2"/>
+          <rect x="-10" y="80" width="4.5" height="10" rx="1.2"/>
+          <rect x="-3.5" y="80" width="4.5" height="10" rx="1.2"/>
+          <rect x="2.5" y="80" width="4.5" height="10" rx="1.2"/>
+          <rect x="8.5" y="80" width="4.5" height="10" rx="1.2"/>
+        </g>
+        <line x1="0" y1="93" x2="0" y2="100" stroke="#020A06" stroke-opacity="0.65" stroke-width="1.4"/>
+      </g>
+
+      <!-- Horizontal Corrupted Static Bars Slicing Through Skull -->
+      <rect x="-92" y="-34" width="184" height="3.5" fill="#00FF9C" fill-opacity="0.65">
+        <animate attributeName="y" values="-92;84;-18;48;-92" dur="2.9s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0.1;0.65;0" dur="2.9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="-78" y="18" width="156" height="2.5" fill="#FF1E3C" fill-opacity="0.7">
+        <animate attributeName="y" values="62;-54;28;-12;62" dur="2.3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0;0.6;0.1;0.7" dur="2.3s" repeatCount="indefinite"/>
       </rect>
     </g>
 
