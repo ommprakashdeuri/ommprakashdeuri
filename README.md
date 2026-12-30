@@ -69,19 +69,6 @@
 
 <br/>
 
-<table border="0" cellspacing="0" cellpadding="0" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/htop.svg" width="100%" alt="htop Discipline Load Monitor" />
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/active-labs.svg" width="100%" alt="Active Labs" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
 <div align="center">
   <img src="assets/packet-divider.svg" width="100%" alt="SYN ACK 200 OK" />
 </div>
