@@ -25,6 +25,12 @@
 
 <br/>
 
+<div align="center">
+  <img src="assets/packet-divider.svg" width="100%" alt="SYN ACK 200 OK" />
+</div>
+
+<br/>
+
 <p><sub><b><code>03 · STACK</code></b></sub></p>
 
 <table>
@@ -63,11 +69,34 @@
 
 <br/>
 
+<table border="0" cellspacing="0" cellpadding="0" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/htop.svg" width="100%" alt="htop Discipline Load Monitor" />
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/active-labs.svg" width="100%" alt="Active Labs" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<div align="center">
+  <img src="assets/packet-divider.svg" width="100%" alt="SYN ACK 200 OK" />
+</div>
+
+<br/>
+
 <p><sub><b><code>04 · TELEMETRY</code></b></sub></p>
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ommprakashdeuri&show_icons=true&bg_color=050805&border_color=143318&title_color=00FF41&text_color=C7F9D0&icon_color=4ADE80&border_radius=14&hide_border=false&include_all_commits=true" alt="GitHub Stats" />
   <img width="49%" src="https://streak-stats.demolab.com/?user=ommprakashdeuri&background=050805&border=143318&stroke=143318&ring=00FF41&fire=00FF41&currStreakLabel=4ADE80&sideLabels=7DA885&currStreakNum=E5FFE9&sideNums=E5FFE9&dates=4D7A56&border_radius=14" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ommprakashdeuri&bg_color=050805&color=4ADE80&line=00FF41&point=E5FFE9&area=true&area_color=00FF41&hide_border=false&border_color=143318&radius=14" alt="Contribution Activity Graph" />
 </p>
 
 <br/>

@@ -1,0 +1,47 @@
+<svg width="490" height="236" viewBox="0 0 490 236" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="labsGlow" cx="0%" cy="0%" r="100%" gradientTransform="translate(420 210) scale(260 180)" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#050805" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="labsClip">
+      <rect x="6" y="6" width="478" height="224" rx="15"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Shell -->
+  <rect x="1" y="1" width="488" height="234" rx="20" fill="#000000" stroke="#143318" stroke-width="1"/>
+  <g clip-path="url(#labsClip)">
+    <rect x="6" y="6" width="478" height="224" rx="15" fill="#050805"/>
+    <rect x="6" y="6" width="478" height="224" fill="url(#labsGlow)"/>
+    <line x1="36" y1="6.5" x2="454" y2="6.5" stroke="#00FF41" stroke-opacity="0.22" stroke-width="1"/>
+  </g>
+  <rect x="6.5" y="6.5" width="477" height="223" rx="14.5" fill="none" stroke="#1E4D24" stroke-width="1"/>
+
+  <!-- Eyebrow -->
+  <text x="32" y="38" fill="#00FF41" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8">05 · ACTIVE LABS</text>
+
+  <!-- Lab 1 -->
+  <rect x="32" y="56" width="426" height="36" rx="8" fill="#0A110A" stroke="#143318" stroke-width="1"/>
+  <text x="46" y="78.5" fill="#E5FFE9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="500">Python Recon &amp; Automation</text>
+  <rect x="378" y="65" width="68" height="18" rx="9" fill="#00FF41" fill-opacity="0.10" stroke="#00FF41" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="412" y="77.5" text-anchor="middle" fill="#00FF41" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">ACTIVE</text>
+
+  <!-- Lab 2 -->
+  <rect x="32" y="100" width="426" height="36" rx="8" fill="#0A110A" stroke="#143318" stroke-width="1"/>
+  <text x="46" y="122.5" fill="#E5FFE9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="500">CTF &amp; Web App Writeups</text>
+  <rect x="378" y="109" width="68" height="18" rx="9" fill="#00FF41" fill-opacity="0.10" stroke="#00FF41" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="412" y="121.5" text-anchor="middle" fill="#86EFAC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">ONGOING</text>
+
+  <!-- Lab 3 -->
+  <rect x="32" y="144" width="426" height="36" rx="8" fill="#0A110A" stroke="#143318" stroke-width="1"/>
+  <text x="46" y="166.5" fill="#E5FFE9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="500">WireGuard Home Lab Mesh</text>
+  <rect x="378" y="153" width="68" height="18" rx="9" fill="#143318" fill-opacity="0.55" stroke="#1E4D24" stroke-width="1"/>
+  <text x="412" y="165.5" text-anchor="middle" fill="#7DA885" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">BUILDING</text>
+
+  <!-- Lab 4 -->
+  <rect x="32" y="188" width="426" height="36" rx="8" fill="#0A110A" stroke="#143318" stroke-width="1"/>
+  <text x="46" y="210.5" fill="#E5FFE9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="500">Binary Analysis &amp; Reverse Eng</text>
+  <rect x="378" y="197" width="68" height="18" rx="9" fill="#143318" fill-opacity="0.55" stroke="#1E4D24" stroke-width="1"/>
+  <text x="412" y="209.5" text-anchor="middle" fill="#7DA885" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">STUDY</text>
+</svg>
