@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg?v=4" width="100%" alt="Omm Prakash Deuri — BCA Cybersecurity Student | Ethical Hacker" />
+  <img src="assets/blood-hero.svg" width="100%" alt="Omm Prakash Deuri — BCA Cybersecurity Student | Ethical Hacker" />
 </div>
 
 <p align="right">
@@ -7,7 +7,7 @@
 </p>
 
 <div align="center">
-  <img src="assets/ascii-terminal.svg?v=4" width="100%" alt="Interactive Exploit Shell" />
+  <img src="assets/blood-terminal.svg" width="100%" alt="Interactive Exploit Shell" />
 </div>
 
 <br/>
@@ -15,10 +15,10 @@
 <table border="0" cellspacing="0" cellpadding="0" width="100%">
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/about-card.svg?v=4" width="100%" alt="About — Think like an attacker" />
+      <img src="assets/blood-about.svg" width="100%" alt="About — Think like an attacker" />
     </td>
     <td width="50%" valign="top">
-      <img src="assets/focus-card.svg?v=4" width="100%" alt="Focus Areas" />
+      <img src="assets/blood-focus.svg" width="100%" alt="Focus Areas" />
     </td>
   </tr>
 </table>
@@ -26,7 +26,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/packet-divider.svg?v=4" width="100%" alt="EXPLOIT PAYLOAD SHELL" />
+  <img src="assets/blood-divider.svg" width="100%" alt="EXPLOIT PAYLOAD SHELL" />
 </div>
 
 <br/>
@@ -70,7 +70,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/packet-divider.svg?v=4" width="100%" alt="EXPLOIT PAYLOAD SHELL" />
+  <img src="assets/blood-divider.svg" width="100%" alt="EXPLOIT PAYLOAD SHELL" />
 </div>
 
 <br/>
@@ -89,5 +89,5 @@
 <br/>
 
 <div align="center">
-  <img src="assets/footer.svg?v=4" width="100%" alt="Footer" />
+  <img src="assets/blood-footer.svg" width="100%" alt="Footer" />
 </div>
