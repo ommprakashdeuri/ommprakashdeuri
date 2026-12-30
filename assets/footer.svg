@@ -1,12 +1,12 @@
 <svg width="1000" height="54" viewBox="0 0 1000 54" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="footLine" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070C0A" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#00E599" stop-opacity="0.45"/>
-      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#070C0A" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#050805" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#00FF41" stop-opacity="0.45"/>
+      <stop offset="65%" stop-color="#00C833" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#050805" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <line x1="0" y1="12" x2="1000" y2="12" stroke="url(#footLine)" stroke-width="1"/>
-  <text x="500" y="38" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.2">OMM PRAKASH DEURI  ·  [EOF]  ·  SECURITY RESEARCH</text>
+  <text x="500" y="38" text-anchor="middle" fill="#4D7A56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.2">OMM PRAKASH DEURI  ·  [EOF]  ·  SECURITY RESEARCH</text>
 </svg>
