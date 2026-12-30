@@ -70,7 +70,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/warrior-laser-hud.gif" width="78%" alt="ASCII Warrior — Master the Sword" />
+  <img src="assets/warrior-scan-live.gif" width="78%" alt="ASCII Warrior — Master the Sword" />
 </div>
 
 <br/>
