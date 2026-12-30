@@ -70,6 +70,12 @@
 <br/>
 
 <div align="center">
+  <img src="assets/warrior-banner.gif" width="78%" alt="ASCII Warrior — Master the Sword" />
+</div>
+
+<br/>
+
+<div align="center">
   <img src="assets/final-divider.svg" width="100%" alt="SYN ACK 200 OK" />
 </div>
 
