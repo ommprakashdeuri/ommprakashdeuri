@@ -1,69 +1,115 @@
-<svg width="1000" height="300" viewBox="0 0 1000 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1000" height="316" viewBox="0 0 1000 316" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="glowLeft" cx="0%" cy="0%" r="100%" gradientTransform="translate(180 60) scale(520 340)" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#A371F7" stop-opacity="0.22"/>
-      <stop offset="45%" stop-color="#6E40C9" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#0B0D12" stop-opacity="0"/>
+    <radialGradient id="glowA" cx="0%" cy="0%" r="100%" gradientTransform="translate(170 60) scale(560 360)" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E599" stop-opacity="0.20"/>
+      <stop offset="45%" stop-color="#00B87A" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070C0A" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowRight" cx="0%" cy="0%" r="100%" gradientTransform="translate(860 240) scale(420 280)" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#A371F7" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#0B0D12" stop-opacity="0"/>
+    <radialGradient id="glowB" cx="0%" cy="0%" r="100%" gradientTransform="translate(860 220) scale(420 300)" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#070C0A" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="outerBorder" x1="0" y1="0" x2="1000" y2="300" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#30363D"/>
-      <stop offset="50%" stop-color="#1F242C"/>
-      <stop offset="100%" stop-color="#30363D"/>
+    <linearGradient id="outerBorder" x1="0" y1="0" x2="1000" y2="316" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A30"/>
+      <stop offset="50%" stop-color="#0E1D17"/>
+      <stop offset="100%" stop-color="#163242"/>
     </linearGradient>
     <linearGradient id="innerBorder" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
-      <stop offset="28%" stop-color="#A371F7" stop-opacity="0.45"/>
-      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="0%" stop-color="#00E599" stop-opacity="0.08"/>
+      <stop offset="28%" stop-color="#00E599" stop-opacity="0.55"/>
+      <stop offset="72%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.06"/>
     </linearGradient>
-    <pattern id="dotGrid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00E599" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E599" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00E599" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#00E599" fill-opacity="0.08"/>
     </pattern>
     <clipPath id="innerClip">
-      <rect x="8" y="8" width="984" height="284" rx="18"/>
+      <rect x="8" y="8" width="984" height="300" rx="18"/>
     </clipPath>
   </defs>
 
   <!-- Outer Double-Bezel Shell -->
-  <rect x="1" y="1" width="998" height="298" rx="24" fill="#050505" stroke="url(#outerBorder)" stroke-width="1"/>
+  <rect x="1" y="1" width="998" height="314" rx="24" fill="#030706" stroke="url(#outerBorder)" stroke-width="1"/>
 
-  <!-- Inner Machined Core -->
+  <!-- Inner Core -->
   <g clip-path="url(#innerClip)">
-    <rect x="8" y="8" width="984" height="284" rx="18" fill="#0B0D12"/>
-    <rect x="8" y="8" width="984" height="284" fill="url(#dotGrid)"/>
-    <rect x="8" y="8" width="984" height="284" fill="url(#glowLeft)"/>
-    <rect x="8" y="8" width="984" height="284" fill="url(#glowRight)"/>
-    <!-- Subtle top specular highlight -->
-    <line x1="60" y1="8.5" x2="940" y2="8.5" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <rect x="8" y="8" width="984" height="300" rx="18" fill="#070C0A"/>
+    <rect x="8" y="8" width="984" height="300" fill="url(#dotGrid)"/>
+    <rect x="8" y="8" width="984" height="300" fill="url(#glowA)"/>
+    <rect x="8" y="8" width="984" height="300" fill="url(#glowB)"/>
+
+    <!-- Subtle Animated Scanline -->
+    <rect x="8" y="-30" width="984" height="44" fill="url(#scanGrad)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="0 360" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Drifting ASCII Binary / Hex Matrix (Right Side Ambient) -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#00E599">
+      <text x="690" y="28" fill-opacity="0.14">0x4F 0x50 0x44 · 01001101
+        <animate attributeName="y" values="-10;330" dur="11s" repeatCount="indefinite"/>
+      </text>
+      <text x="738" y="80" fill-opacity="0.10">:: SYN · ACK · ESCALATE ::
+        <animate attributeName="y" values="-40;330" dur="14s" repeatCount="indefinite"/>
+      </text>
+      <text x="710" y="160" fill-opacity="0.12">01110011 01101000 01100101
+        <animate attributeName="y" values="-20;330" dur="9.5s" repeatCount="indefinite"/>
+      </text>
+      <text x="770" y="220" fill-opacity="0.09" fill="#38BDF8">root@tony:~# ./recon.sh
+        <animate attributeName="y" values="-30;330" dur="12.5s" repeatCount="indefinite"/>
+      </text>
+    </g>
+
+    <!-- Top Specular Highlight -->
+    <line x1="60" y1="8.5" x2="940" y2="8.5" stroke="#00E599" stroke-opacity="0.28" stroke-width="1"/>
   </g>
-  <rect x="8.5" y="8.5" width="983" height="283" rx="17.5" fill="none" stroke="url(#innerBorder)" stroke-width="1"/>
+  <rect x="8.5" y="8.5" width="983" height="299" rx="17.5" fill="none" stroke="url(#innerBorder)" stroke-width="1"/>
 
   <!-- Eyebrow Pill -->
-  <rect x="52" y="48" width="252" height="26" rx="13" fill="#A371F7" fill-opacity="0.08" stroke="#A371F7" stroke-opacity="0.32" stroke-width="1"/>
-  <circle cx="67" cy="61" r="3.2" fill="#A371F7"/>
-  <text x="79" y="65" fill="#D2A8FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">OFFENSIVE SECURITY · INDIA</text>
+  <rect x="52" y="46" width="256" height="26" rx="13" fill="#00E599" fill-opacity="0.08" stroke="#00E599" stroke-opacity="0.38" stroke-width="1"/>
+  <circle cx="67" cy="59" r="3.2" fill="#00E599">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="79" y="63" fill="#5EF2BD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">OFFENSIVE SECURITY · INDIA</text>
 
-  <!-- Status indicator (top right) -->
-  <rect x="786" y="48" width="162" height="26" rx="13" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <circle cx="803" cy="61" r="3" fill="#3FB950"/>
-  <text x="814" y="65" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">ACTIVE RESEARCH</text>
+  <!-- Right Status Pill -->
+  <rect x="782" y="46" width="166" height="26" rx="13" fill="#0B1410" stroke="#1E3A30" stroke-width="1"/>
+  <circle cx="799" cy="59" r="3" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="810" y="63" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">LIVE TELEMETRY</text>
 
-  <!-- Display Name -->
-  <text x="52" y="148" fill="#F0F3F6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Geist', system-ui, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.6">Omm Prakash Deuri</text>
+  <!-- Animated ASCII Shield Emblem (Right) -->
+  <g transform="translate(768, 92)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#00E599">
+    <text x="0" y="14" fill-opacity="0.90">  ╔══════════════╗</text>
+    <text x="0" y="30" fill-opacity="0.80">  ║  &gt;_  SHIELD  ║</text>
+    <text x="0" y="46" fill-opacity="0.72" fill="#38BDF8">  ║  //  SWORD   ║</text>
+    <text x="0" y="62" fill-opacity="0.85">  ╚══════╤═══════╝</text>
+    <text x="0" y="78" fill-opacity="0.65">     \   │   /</text>
+    <text x="0" y="94" fill-opacity="0.50">      \  ▼  /</text>
+    <text x="0" y="110" fill-opacity="0.95">       [ TONY ]</text>
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="3.4s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Display Name with Blinking Cursor -->
+  <text x="52" y="148" fill="#F0FDF4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Geist', system-ui, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.6">Omm Prakash Deuri</text>
+  <rect x="576" y="106" width="12" height="44" rx="2" fill="#00E599">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.05s" repeatCount="indefinite"/>
+  </rect>
 
   <!-- Subtitle -->
-  <text x="52" y="186" fill="#A371F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="19" font-weight="500" letter-spacing="-0.2">BCA Cybersecurity Student</text>
-  <text x="296" y="186" fill="#30363D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">/</text>
-  <text x="314" y="186" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="19" font-weight="400">Aspiring Ethical Hacker</text>
+  <text x="52" y="188" fill="#00E599" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="18.5" font-weight="600" letter-spacing="-0.1">BCA Cybersecurity Student</text>
+  <text x="292" y="188" fill="#1E3A30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">/</text>
+  <text x="310" y="188" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="18.5" font-weight="400">Aspiring Ethical Hacker</text>
 
   <!-- Hairline Divider -->
-  <line x1="52" y1="218" x2="948" y2="218" stroke="#1F242C" stroke-width="1"/>
+  <line x1="52" y1="228" x2="948" y2="228" stroke="#13231D" stroke-width="1"/>
 
-  <!-- Quote & Handle Footer inside Hero -->
-  <text x="52" y="252" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.2">“To build the ultimate shield, you first have to master the sword.”</text>
-  <text x="948" y="252" text-anchor="end" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.8">@ommprakashdeuri</text>
+  <!-- Quote & Handle -->
+  <text x="52" y="264" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.2">“To build the ultimate shield, you first have to master the sword.”</text>
+  <text x="948" y="264" text-anchor="end" fill="#5EF2BD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.8">@ommprakashdeuri</text>
 </svg>

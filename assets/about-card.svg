@@ -1,8 +1,8 @@
 <svg width="490" height="236" viewBox="0 0 490 236" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <radialGradient id="aboutGlow" cx="0%" cy="0%" r="100%" gradientTransform="translate(60 20) scale(280 180)" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#A371F7" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#0B0D12" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#00E599" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#070C0A" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="aboutClip">
       <rect x="6" y="6" width="478" height="224" rx="15"/>
@@ -10,27 +10,27 @@
   </defs>
 
   <!-- Outer Shell -->
-  <rect x="1" y="1" width="488" height="234" rx="20" fill="#050505" stroke="#1F242C" stroke-width="1"/>
+  <rect x="1" y="1" width="488" height="234" rx="20" fill="#030706" stroke="#13231D" stroke-width="1"/>
   <!-- Inner Core -->
   <g clip-path="url(#aboutClip)">
-    <rect x="6" y="6" width="478" height="224" rx="15" fill="#0B0D12"/>
+    <rect x="6" y="6" width="478" height="224" rx="15" fill="#070C0A"/>
     <rect x="6" y="6" width="478" height="224" fill="url(#aboutGlow)"/>
-    <line x1="36" y1="6.5" x2="454" y2="6.5" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="36" y1="6.5" x2="454" y2="6.5" stroke="#00E599" stroke-opacity="0.22" stroke-width="1"/>
   </g>
-  <rect x="6.5" y="6.5" width="477" height="223" rx="14.5" fill="none" stroke="#21262D" stroke-width="1"/>
+  <rect x="6.5" y="6.5" width="477" height="223" rx="14.5" fill="none" stroke="#1E3A30" stroke-width="1"/>
 
   <!-- Eyebrow -->
-  <text x="32" y="42" fill="#A371F7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8">01 · PROFILE</text>
+  <text x="32" y="42" fill="#00E599" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8">01 · PROFILE</text>
 
   <!-- Heading -->
-  <text x="32" y="76" fill="#F0F3F6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4">Think like an attacker.</text>
+  <text x="32" y="76" fill="#F0FDF4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4">Think like an attacker.</text>
 
   <!-- Body Copy -->
-  <text x="32" y="112" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13.5">Aspiring cybersecurity researcher focused on</text>
-  <text x="32" y="134" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13.5">understanding how systems break—so they can</text>
-  <text x="32" y="156" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13.5">be engineered to endure.</text>
+  <text x="32" y="112" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13.5">Aspiring cybersecurity researcher focused on</text>
+  <text x="32" y="134" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13.5">understanding how systems break—so they can</text>
+  <text x="32" y="156" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13.5">be engineered to endure.</text>
 
   <!-- Subtle Hairline + Quote -->
-  <line x1="32" y1="180" x2="458" y2="180" stroke="#1F242C" stroke-width="1"/>
-  <text x="32" y="206" fill="#D2A8FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.2">“To beat a hacker, you have to think like one.”</text>
+  <line x1="32" y1="180" x2="458" y2="180" stroke="#13231D" stroke-width="1"/>
+  <text x="32" y="206" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.2">“To beat a hacker, you have to think like one.”</text>
 </svg>
