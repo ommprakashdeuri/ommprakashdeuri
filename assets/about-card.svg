@@ -1,51 +1,51 @@
 <svg width="490" height="236" viewBox="0 0 490 236" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="aboutGlow" cx="0%" cy="0%" r="100%" gradientTransform="translate(60 20) scale(280 180)" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00FF41" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#050805" stop-opacity="0"/>
+    <radialGradient id="aboutBlood" cx="0%" cy="0%" r="100%" gradientTransform="translate(60 20) scale(290 190)" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF1736" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#080304" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="aboutScan" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00FF41" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00FF41" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#00FF41" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FF1736" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF1736" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FF1736" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="aboutClip">
-      <rect x="6" y="6" width="478" height="224" rx="15"/>
+      <rect x="6" y="6" width="478" height="224" rx="14"/>
     </clipPath>
   </defs>
 
-  <!-- Outer Shell -->
-  <rect x="1" y="1" width="488" height="234" rx="20" fill="#000000" stroke="#143318" stroke-width="1"/>
-  <!-- Inner Core -->
+  <rect x="1" y="1" width="488" height="234" rx="18" fill="#000000" stroke="#3D0A14" stroke-width="1"/>
   <g clip-path="url(#aboutClip)">
-    <rect x="6" y="6" width="478" height="224" rx="15" fill="#050805"/>
-    <rect x="6" y="6" width="478" height="224" fill="url(#aboutGlow)"/>
-    <line x1="36" y1="6.5" x2="454" y2="6.5" stroke="#00FF41" stroke-opacity="0.22" stroke-width="1"/>
-    <!-- Sweeping Top Specular Line -->
-    <rect x="-120" y="6" width="120" height="2" fill="url(#aboutScan)">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="620 0" dur="4.2s" repeatCount="indefinite"/>
+    <rect x="6" y="6" width="478" height="224" rx="14" fill="#080304"/>
+    <rect x="6" y="6" width="478" height="224" fill="url(#aboutBlood)"/>
+    <!-- Blood drips from top edge -->
+    <rect x="412" y="6" width="4" height="14" rx="2" fill="#B8001F">
+      <animate attributeName="height" values="10;32;10" dur="4.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="428" y="6" width="3" height="10" rx="1.5" fill="#FF1736">
+      <animate attributeName="height" values="8;24;8" dur="3.3s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Sweeping Arterial Scan Line -->
+    <rect x="-120" y="6" width="120" height="2.5" fill="url(#aboutScan)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="620 0" dur="3.6s" repeatCount="indefinite"/>
     </rect>
   </g>
-  <rect x="6.5" y="6.5" width="477" height="223" rx="14.5" fill="none" stroke="#1E4D24" stroke-width="1"/>
+  <rect x="6.5" y="6.5" width="477" height="223" rx="13.5" fill="none" stroke="#590E1C" stroke-width="1"/>
 
-  <!-- Eyebrow with Live Dot -->
-  <circle cx="36" cy="38" r="2.8" fill="#00FF41">
-    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  <circle cx="36" cy="38" r="3" fill="#FF1736">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/>
   </circle>
-  <text x="48" y="42" fill="#00FF41" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8">01 · PROFILE</text>
+  <text x="48" y="42" fill="#FF1736" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8">01 · PROFILE</text>
 
-  <!-- Heading -->
-  <text x="32" y="76" fill="#E5FFE9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4">Think like an attacker.</text>
+  <text x="32" y="76" fill="#F8F0F2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">Think like an attacker.</text>
 
-  <!-- Body Copy -->
-  <text x="32" y="112" fill="#7DA885" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13.5">Aspiring cybersecurity researcher focused on</text>
-  <text x="32" y="134" fill="#7DA885" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13.5">understanding how systems break—so they can</text>
-  <text x="32" y="156" fill="#7DA885" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13.5">be engineered to endure.</text>
+  <text x="32" y="112" fill="#A89598" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13.5">Cybersecurity researcher obsessed with</text>
+  <text x="32" y="134" fill="#A89598" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13.5">how systems fracture—so they can be</text>
+  <text x="32" y="156" fill="#A89598" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13.5">hardened against real adversaries.</text>
 
-  <!-- Subtle Hairline + Quote + Blinking Cursor -->
-  <line x1="32" y1="180" x2="458" y2="180" stroke="#143318" stroke-width="1"/>
-  <text x="32" y="206" fill="#86EFAC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.2">“To beat a hacker, you have to think like one.”</text>
-  <rect x="372" y="195" width="7" height="13" rx="1" fill="#00FF41">
-    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+  <line x1="32" y1="180" x2="458" y2="180" stroke="#3D0A14" stroke-width="1"/>
+  <text x="32" y="206" fill="#00FF9C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.2">“To beat a hacker, you have to think like one.”</text>
+  <rect x="372" y="195" width="7" height="13" rx="1" fill="#FF1736">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="0.9s" repeatCount="indefinite"/>
   </rect>
 </svg>
