@@ -7,7 +7,7 @@
 </p>
 
 <div align="center">
-  <img src="assets/ascii-terminal.svg" width="100%" alt="Interactive ASCII Terminal" />
+  <img src="assets/ascii-terminal.svg?v=2" width="100%" alt="Interactive ASCII Terminal" />
 </div>
 
 <br/>
