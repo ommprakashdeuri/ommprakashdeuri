@@ -104,7 +104,7 @@
   <!-- Subtitle -->
   <text x="52" y="188" fill="#00FF41" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="18.5" font-weight="600" letter-spacing="-0.1">BCA Cybersecurity Student</text>
   <text x="292" y="188" fill="#1E4D24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">/</text>
-  <text x="310" y="188" fill="#86EFAC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="18.5" font-weight="400">Aspiring Ethical Hacker</text>
+  <text x="310" y="188" fill="#86EFAC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="18.5" font-weight="400">Ethical Hacker</text>
 
   <!-- Hairline Divider -->
   <line x1="52" y1="228" x2="948" y2="228" stroke="#143318" stroke-width="1"/>
